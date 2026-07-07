@@ -1,6 +1,6 @@
 # Inteligência de Mercado e Benchmarking — Nur Mah Museum
 
-[![CI](https://github.com/OWNER/REPO/actions/workflows/ci.yml/badge.svg)](https://github.com/OWNER/REPO/actions/workflows/ci.yml)
+[![CI](https://github.com/Marcosamorim897/desafio-data2-dados/actions/workflows/ci.yml/badge.svg)](https://github.com/Marcosamorim897/desafio-data2-dados/actions/workflows/ci.yml)
 
 Análise de dados do setor de museus americano (Museum Data Files, IMLS 2018) para
 apoiar a estratégia de captação de recursos e parcerias do **Nur Mah Museum**, museu de
