@@ -1,0 +1,25 @@
+# Dados brutos e derivados (100% reproduziveis via src/download_data.py +
+# src/data_cleaning.py -- ver README). Nao versionamos dados pois sao grandes
+# e totalmente regeneraveis a partir da fonte oficial (IMLS).
+data/raw/
+data/processed/
+
+# Ambiente Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+*.egg-info/
+
+# Streamlit
+.streamlit/
+
+# Editor / SO
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Claude Code local (config de preview, nao faz parte da solucao)
+.claude/
